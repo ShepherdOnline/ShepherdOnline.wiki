@@ -9,3 +9,5 @@
 `---`
 
 `Post goes here.`
+
+[wpghs target='view' type='link' text='Here is my post on GitHub']
